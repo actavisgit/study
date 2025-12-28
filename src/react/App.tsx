@@ -1,4 +1,4 @@
-import {createRoot} from "react-dom/client";
+import { createRoot } from "react-dom/client";
 import Clicker from "./clicker";
 import PreviousClicker from "./previous-clicker";
 import InputFocus from "./input-focus";
@@ -11,8 +11,8 @@ const App = () => {
             {/*<Clicker />*/}
             {/*<PreviousClicker />*/}
             {/*<InputFocus />*/}
-            {/*<RickAndMorty />*/}
-            <LazyStateInit/>
+            <RickAndMorty />
+            {/*<LazyStateInit/>*/}
         </div>
     );
 };
